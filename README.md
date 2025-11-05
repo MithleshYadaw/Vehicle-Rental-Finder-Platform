@@ -1,54 +1,29 @@
-# Geo-Enabled Rental Room Finder
+# 🚗 Vehicle Rental Finder Platform
 
-A **full-stack web application** developed using the **MERN (MongoDB, Express, React, Node.js)** stack.  
-It allows users to **discover rental rooms near their location** through an interactive map interface.  
-The system includes **secure authentication**, **room posting features**, and a **responsive user dashboard**.
+A full-stack **MERN (MongoDB, Express, React, Node.js)** web application that allows users to explore and book rental vehicles available in their vicinity. The platform provides a smooth experience for both customers and vehicle owners, featuring real-time map integration, secure authentication, and responsive design.
 
 ---
 
-## 1. Overview
+## 🌟 Features
 
-The Geo-Enabled Rental Room Finder helps users locate nearby rooms within a customizable distance range.  
-It integrates browser geolocation with Leaflet maps and provides an easy way for users to post or view available rooms.
-
----
-
-## 2. Key Features
-
-- **Secure JWT Authentication** – Login and registration with protected routes.  
-- **Map-Based Room Search** – Interactive map view using Leaflet.js and Geolocation API.  
-- **Room Posting Dashboard** – Add, manage, and delete room listings with details like title, price, and preferences.  
-- **Responsive Design** – Built using Bootstrap for consistent performance across all devices.  
-- **Context API State Management** – Handles global application state efficiently.
+- **🔍 Vehicle Search:** Users can view available rental vehicles near their location using an interactive map.  
+- **🗺️ Real-Time Map:** Integrated **Leaflet.js** with the **Geolocation API** to display vehicles dynamically within a flexible search radius.  
+- **👤 Owner Dashboard:** Vehicle owners can add, update, or remove listings, manage pricing, and check booking status.  
+- **🔐 Secure Authentication:** Implemented **JWT-based authentication** with protected routes and role-based access.  
+- **📱 Responsive UI:** Built using **Bootstrap** and React **Context API** for state management and smooth navigation.  
+- **⚙️ RESTful APIs:** Backend powered by Express.js with structured REST endpoints for vehicles, users, and bookings.
 
 ---
 
-## 3. Technology Stack
+## 🧩 Tech Stack
 
-| Component | Technology Used |
-|------------|----------------|
-| **Frontend** | React.js, Bootstrap, Leaflet.js, Context API |
-| **Backend** | Node.js, Express.js |
-| **Database** | MongoDB, Mongoose |
-| **Authentication** | JSON Web Tokens (JWT) |
-| **API Type** | RESTful APIs |
+**Frontend:** React.js, Context API, Bootstrap, Leaflet.js  
+**Backend:** Node.js, Express.js, MongoDB, Mongoose  
+**Authentication:** JWT (JSON Web Tokens)  
+**APIs:** REST APIs, Geolocation API  
 
 ---
 
-## 4. Application Modules
 
-| Module | Description |
-|---------|-------------|
-| **User Authentication** | Manages registration, login, and secure sessions using JWT. |
-| **Room Search** | Displays nearby room listings on an interactive Leaflet map. |
-| **Room Management** | Allows logged-in users to create and manage their own listings. |
-| **Responsive UI** | Optimized for both desktop and mobile devices. |
-
----
-
-## 5. Installation and Setup
-
-### Step 1: Clone the Repository
-```bash
-git clone https://github.com/Deepeshpatel619/Room-Finder.git
-cd Room-Finder
+   git clone https://github.com/yourusername/vehicle-rental-finder.git
+   cd vehicle-rental-finder
